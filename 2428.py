@@ -19,4 +19,3 @@ def gamegeless_level(index_fase):
     stay_in_level = reset_if((levels_games != index_fase) & (levels_games != index_fase + 1))
 
     return start & complete & no_damage & stay_in_level
-
